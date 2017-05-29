@@ -45,8 +45,10 @@ http://haythamfayek.com/2016/04/21/speech-processing-for-machine-learning.html
 28/5/17
 Started readings on Hidden Markov Models.
 Wrote a small program that gets the feature vectors, given an audio file using librosa package.
+Started looking into LSTM recurrent neural networks which has to be used for speech to text.
 
 Links:
 http://www.wcsit.org/pub/2012/vol.2.no.6/Text-Independent%20Speaker%20Identification%20Using%20Hidden%20Markov%20Model.pdf
 http://www.cs.cmu.edu/~roni/10601-slides/hmm-for-asr-whw.pdf
 https://librosa.github.io
+http://andrew.gibiansky.com/blog/machine-learning/speech-recognition-neural-networks/
