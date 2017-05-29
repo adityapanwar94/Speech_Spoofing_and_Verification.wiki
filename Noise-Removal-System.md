@@ -1,7 +1,7 @@
 This page contains information about the Noise Removal System made for the Speech Recognising System.
 Spectral Subtraction Algorithm was used to remove noise.
 
-STATUS : Testing...
+STATUS : Tuning...
 
 Concept:
 
@@ -17,6 +17,7 @@ STEPS:
 
 Notes:
 1. A brief period of silence (around 0.5 seconds) before speech makes the system better at removing noise.
+2. We are mostly working in a noise free environment. So, it is important that the system works in a low SNR environment.
 
 CHALLENGES:
 
