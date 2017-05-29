@@ -41,3 +41,12 @@ Links:
 http://www2.cmpe.boun.edu.tr/courses/cmpe362/spring2014/files/projects/MFCC%20Feature%20Extraction.pdf
 https://librosa.github.io/librosa/generated/librosa.feature.mfcc.html#librosa.feature.mfcc
 http://haythamfayek.com/2016/04/21/speech-processing-for-machine-learning.html
+
+28/5/17
+Started readings on Hidden Markov Models.
+Wrote a small program that gets the feature vectors, given an audio file using librosa package.
+
+Links:
+http://www.wcsit.org/pub/2012/vol.2.no.6/Text-Independent%20Speaker%20Identification%20Using%20Hidden%20Markov%20Model.pdf
+http://www.cs.cmu.edu/~roni/10601-slides/hmm-for-asr-whw.pdf
+https://librosa.github.io
