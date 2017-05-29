@@ -40,3 +40,4 @@ Improving the Noise Removal System.
 Links:
 http://www2.cmpe.boun.edu.tr/courses/cmpe362/spring2014/files/projects/MFCC%20Feature%20Extraction.pdf
 https://librosa.github.io/librosa/generated/librosa.feature.mfcc.html#librosa.feature.mfcc
+http://haythamfayek.com/2016/04/21/speech-processing-for-machine-learning.html
