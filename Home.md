@@ -1,1 +1,42 @@
 Welcome to the eYSIP-2017_Speech_Spoofing_and_Verification wiki!
+
+Daily Updates
+
+22/5/17
+
+Allotment of Projects
+
+23/5/17
+
+Meeting with mentors. Goals Discussed. 
+Basic Readings Started.
+
+Links : 
+https://pdfs.semanticscholar.org/b543/bebfc1e6f6985193eafc9d7e74dbee08253e.pdf
+http://www.cs.ubc.ca/~murphyk/Bayes/rabiner.pdf
+http://accentsjournals.org/PaperDirectory/Journal/IJACR/2012/12/23.pdf
+
+24/5/17
+Document created after a literature survey.
+Low Pass filter designed and Python Scipy, Numpy & Matplotlib functions familiarised.
+
+25/5/17
+Readings on Spectral Subtraction Method.
+Band Pass Filter for Speech Signals designed and Uploaded to GitHub.
+
+Links:
+http://file.scirp.org/pdf/JSIP_2014051615300944.pdf
+http://mirlab.org/jang/books/audioSignalProcessing/
+
+26/5/17
+Implementation of Spectral Subtraction method.
+All errors were corrected. Some tuning was made to adapt it to specific SNRs
+
+27/5/17
+Survey to select best feature extraction method.
+Learning About MFCC Method of Feature Extraction.
+Improving the Noise Removal System.
+
+Links:
+http://www2.cmpe.boun.edu.tr/courses/cmpe362/spring2014/files/projects/MFCC%20Feature%20Extraction.pdf
+https://librosa.github.io/librosa/generated/librosa.feature.mfcc.html#librosa.feature.mfcc
