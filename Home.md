@@ -52,3 +52,9 @@ http://www.wcsit.org/pub/2012/vol.2.no.6/Text-Independent%20Speaker%20Identifica
 http://www.cs.cmu.edu/~roni/10601-slides/hmm-for-asr-whw.pdf
 https://librosa.github.io
 http://andrew.gibiansky.com/blog/machine-learning/speech-recognition-neural-networks/
+
+29/5/17
+More Readings on HMM Algorithms
+1. Forward - Backward Algorithm
+2. Baum - Welch Algorithm
+3. Viterbi Algorithm
