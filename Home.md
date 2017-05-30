@@ -72,10 +72,12 @@ Looked into the implementation methods of LSTM in python(pybrain/keras)
 Links:
 
 https://en.wikipedia.org/wiki/Baum–Welch_algorithm
+http://www.dtic.mil/dtic/tr/fulltext/u2/a320696.pdf
+http://www.ijeit.com/Vol%203/Issue%201/IJEIT1412201307_16.pdf
+https://www.cse.iitb.ac.in/~nirav06/i/HMM_Report.pdf
 https://en.wikipedia.org/wiki/Forward–backward_algorithm
 https://www.youtube.com/watch?v=9yl4XGp5OEg
 https://en.wikipedia.org/wiki/Expectation-maximization_algorithm
 https://www.youtube.com/watch?v=AnbiNaVp3eQ
 https://stackoverflow.com/questions/25967922/pybrain-time-series-prediction-using-lstm-recurrent-nets
-
 
