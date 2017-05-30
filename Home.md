@@ -42,7 +42,7 @@ http://www2.cmpe.boun.edu.tr/courses/cmpe362/spring2014/files/projects/MFCC%20Fe
 https://librosa.github.io/librosa/generated/librosa.feature.mfcc.html#librosa.feature.mfcc
 http://haythamfayek.com/2016/04/21/speech-processing-for-machine-learning.html
 
-28/5/17
+29/5/17
 Started readings on Hidden Markov Models.
 Wrote a small program that gets the feature vectors, given an audio file using librosa package.
 Started looking into LSTM recurrent neural networks which has to be used for speech to text.
@@ -55,12 +55,15 @@ http://www.cs.cmu.edu/~roni/10601-slides/hmm-for-asr-whw.pdf
 https://librosa.github.io
 http://andrew.gibiansky.com/blog/machine-learning/speech-recognition-neural-networks/
 
-29/5/17
+30/5/17
 Readings on HMM Algorithms & Implementations
 1. Forward - Backward Algorithm
 2. Baum - Welch Algorithm
+Looked into the implementation methods of LSTM in python(pybrain/keras)
 
 Links:
 https://en.wikipedia.org/wiki/Baum–Welch_algorithm
 https://en.wikipedia.org/wiki/Forward–backward_algorithm
+https://stackoverflow.com/questions/25967922/pybrain-time-series-prediction-using-lstm-recurrent-nets
+
 
