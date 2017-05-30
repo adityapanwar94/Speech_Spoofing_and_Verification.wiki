@@ -67,7 +67,8 @@ http://andrew.gibiansky.com/blog/machine-learning/speech-recognition-neural-netw
 Readings on HMM Algorithms & Implementations
 1. Forward - Backward Algorithm
 2. Baum - Welch Algorithm.
-Looked into the implementation methods of LSTM in python(pybrain/keras)
+Looked into the implementation methods of LSTM in python(pybrain/keras).
+New library for mfcc feature extraction found(python_speech_features)
 
 Links:
 
@@ -80,4 +81,5 @@ https://www.youtube.com/watch?v=9yl4XGp5OEg
 https://en.wikipedia.org/wiki/Expectation-maximization_algorithm
 https://www.youtube.com/watch?v=AnbiNaVp3eQ
 https://stackoverflow.com/questions/25967922/pybrain-time-series-prediction-using-lstm-recurrent-nets
+https://github.com/jameslyons/python_speech_features
 
