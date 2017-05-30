@@ -48,13 +48,19 @@ Wrote a small program that gets the feature vectors, given an audio file using l
 Started looking into LSTM recurrent neural networks which has to be used for speech to text.
 
 Links:
-http://www.wcsit.org/pub/2012/vol.2.no.6/Text-Independent%20Speaker%20Identification%20Using%20Hidden%20Markov%20Model.pdf
+http://www.wcsit.org/pub/2012/vol.2.no.6/Text-
+Independent%20Speaker%20Identification%20Using%20Hidden%20Markov%20Model.pdf
+http://www.dtic.mil/dtic/tr/fulltext/u2/a320696.pdf
 http://www.cs.cmu.edu/~roni/10601-slides/hmm-for-asr-whw.pdf
 https://librosa.github.io
 http://andrew.gibiansky.com/blog/machine-learning/speech-recognition-neural-networks/
 
 29/5/17
-More Readings on HMM Algorithms
+Readings on HMM Algorithms & Implementations
 1. Forward - Backward Algorithm
 2. Baum - Welch Algorithm
-3. Viterbi Algorithm
+
+Links:
+https://en.wikipedia.org/wiki/Baum–Welch_algorithm
+https://en.wikipedia.org/wiki/Forward–backward_algorithm
+
