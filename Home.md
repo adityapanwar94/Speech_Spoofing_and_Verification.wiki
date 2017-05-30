@@ -33,6 +33,7 @@ Implementation of Spectral Subtraction method.
 All errors were corrected. Some tuning was made to adapt it to specific SNRs
 
 27/5/17
+
 Survey to select best feature extraction method.
 Learning About MFCC Method of Feature Extraction.
 Improving the Noise Removal System.
@@ -43,6 +44,7 @@ https://librosa.github.io/librosa/generated/librosa.feature.mfcc.html#librosa.fe
 http://haythamfayek.com/2016/04/21/speech-processing-for-machine-learning.html
 
 29/5/17
+
 Started readings on Hidden Markov Models.
 Wrote a small program that gets the feature vectors, given an audio file using librosa package.
 Started looking into LSTM recurrent neural networks which has to be used for speech to text.
@@ -56,15 +58,18 @@ https://librosa.github.io
 http://andrew.gibiansky.com/blog/machine-learning/speech-recognition-neural-networks/
 
 30/5/17
+
 Readings on HMM Algorithms & Implementations
 1. Forward - Backward Algorithm
 2. Baum - Welch Algorithm.
-
 Looked into the implementation methods of LSTM in python(pybrain/keras)
 
 Links:
 https://en.wikipedia.org/wiki/Baum–Welch_algorithm
 https://en.wikipedia.org/wiki/Forward–backward_algorithm
+https://www.youtube.com/watch?v=9yl4XGp5OEg
+https://en.wikipedia.org/wiki/Expectation-maximization_algorithm
+https://www.youtube.com/watch?v=AnbiNaVp3eQ
 https://stackoverflow.com/questions/25967922/pybrain-time-series-prediction-using-lstm-recurrent-nets
 
 
