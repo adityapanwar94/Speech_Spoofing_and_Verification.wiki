@@ -58,7 +58,8 @@ http://andrew.gibiansky.com/blog/machine-learning/speech-recognition-neural-netw
 30/5/17
 Readings on HMM Algorithms & Implementations
 1. Forward - Backward Algorithm
-2. Baum - Welch Algorithm
+2. Baum - Welch Algorithm.
+
 Looked into the implementation methods of LSTM in python(pybrain/keras)
 
 Links:
