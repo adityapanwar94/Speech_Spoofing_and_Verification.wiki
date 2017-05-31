@@ -84,3 +84,11 @@ https://www.youtube.com/watch?v=AnbiNaVp3eQ
 https://stackoverflow.com/questions/25967922/pybrain-time-series-prediction-using-lstm-recurrent-nets
 https://github.com/jameslyons/python_speech_features
 
+31/5/17
+
+Started implementation of HMM Algorithms.
+Currently Making Forward Algorithm to compute Probability of Observation given a trained model.
+
+Challenges :
+
+Scaling of forward parameter alpha, which will become numerically insignificant when observation is long.
