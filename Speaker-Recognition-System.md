@@ -10,12 +10,12 @@ STEPS:
 4. Classification : Forward Algorithm
 5. Evaluation
 
-MFCC: 
+MFCC:
 
 Speech is a 1D time signal. Speech as such does not provide much valuable information for further processing. So, some features of speech need to be selected so that results are good.
 MFCC is a method of feature extraction which models the way humans perceive the world. We are more sensitive to certain frequencies and less sensitive to certain other. MFCC takes that into account and generates a feature vector which will be used to train the Model.
 
-Vector Quantisation
+Vector Quantisation:
 
 The input to a HMM is of the form of observations which are a predefined set of Codewords. Whereas the output from MFCC is a set of real valued vectors. We need a mechanism to map this onto a discrete Codebook. So, we make use of some type of a Clustering Algorithm. We use K-Means clustering for this purpose as it has been proven to give good results.
 
