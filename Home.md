@@ -92,3 +92,13 @@ Currently Making Forward Algorithm to compute Probability of Observation given a
 Challenges :
 
 Scaling of forward parameter alpha, which will become numerically insignificant when observation is long.
+
+1/6/17
+
+Formulated Problem statement clearly. Understood Vector Quantisation and Classification, given a model.
+Made a simple Workflow chart.
+
+Challenges:
+
+Understanding the difference between Vector Quantisation and Clustering.
+Implementing the Mathematical Structure of a Hidden Markov Model in Python and maintaining consistency.
