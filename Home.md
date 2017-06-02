@@ -102,3 +102,9 @@ Challenges:
 
 Understanding the difference between Vector Quantisation and Clustering.
 Implementing the Mathematical Structure of a Hidden Markov Model in Python and maintaining consistency.
+
+2/6/17
+
+Understood the Working of K-Means algorithm and tested it on various data sets. Currently using the K-Means class from scikit-learn package. LBG method is also considered to implement clustering.
+Organised the coding a little bit. Created separate classes and Python files for various parts of the program.
+Implemented the Classification Program using Forward Algorithm and Vector Quantisation.
