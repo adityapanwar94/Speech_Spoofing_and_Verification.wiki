@@ -108,3 +108,15 @@ Implementing the Mathematical Structure of a Hidden Markov Model in Python and m
 Understood the Working of K-Means algorithm and tested it on various data sets. Currently using the K-Means class from scikit-learn package. LBG method is also considered to implement clustering.
 Organised the coding a little bit. Created separate classes and Python files for various parts of the program.
 Implemented the Classification Program using Forward Algorithm and Vector Quantisation.
+
+3/6/17
+Started Work on Training Algorithms. Experimenting with various methods including
+1. Forward Backward
+2. hmmlearn Package
+
+5/6/17
+Continued work on Forward Backward Algorithm. Implemented Scaling and Improved Modularity of overall code.
+Working on Interfacing Training and Classifier Programs.
+
+6/6/17
+Project Presentations...
