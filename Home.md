@@ -117,6 +117,14 @@ Started Work on Training Algorithms. Experimenting with various methods includin
 5/6/17
 Continued work on Forward Backward Algorithm. Implemented Scaling and Improved Modularity of overall code.
 Working on Interfacing Training and Classifier Programs.
+Started learning about tensorflow.
+
+https://www.tensorflow.org/get_started/
 
 6/6/17
 Project Presentations...
+
+7/6/17
+Going through some sample LSTM and CTC code(reference) on tensorflow.
+https://github.com/igormq/ctc_tensorflow_example/blob/master/ctc_tensorflow_example.py
+
