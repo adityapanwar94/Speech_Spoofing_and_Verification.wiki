@@ -128,3 +128,9 @@ Project Presentations...
 Going through some sample LSTM and CTC code(reference) on tensorflow.
 https://github.com/igormq/ctc_tensorflow_example/blob/master/ctc_tensorflow_example.py
 
+8/6/17, 9/6/17
+Worked on HMM Training.
+Obtained ELSDSR Dataset for Speaker Identification.
+Trying to use hmmlearn library. If it doesn't work, have to use HMM Forward Backward Implementation.
+Obtained a little improvement on training and testing.
+
