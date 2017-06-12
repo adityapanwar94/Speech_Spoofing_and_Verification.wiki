@@ -128,9 +128,15 @@ Project Presentations...
 Going through some sample LSTM and CTC code(reference) on tensorflow.
 https://github.com/igormq/ctc_tensorflow_example/blob/master/ctc_tensorflow_example.py
 
-8/6/17, 9/6/17
+8/6/17 to 10/6/17
 Worked on HMM Training.
 Obtained ELSDSR Dataset for Speaker Identification.
 Trying to use hmmlearn library. If it doesn't work, have to use HMM Forward Backward Implementation.
 Obtained a little improvement on training and testing.
+Obtaining new data sets.
+Found a few bugs in the code. Found out how to tune a few parameters like Number of States, Number of Clusters etc...
+
+12/6/17
+Trained HMM for 3 speakers and obtained close to 100% accuracy. Number of States = 8 and Number of Clusters = 1024.
+Trying to obtain more data so that the probability margins are not very close.
 
