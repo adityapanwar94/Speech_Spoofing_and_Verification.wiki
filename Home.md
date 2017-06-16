@@ -51,6 +51,7 @@ http://haythamfayek.com/2016/04/21/speech-processing-for-machine-learning.html
 
 Started readings on Hidden Markov Models.
 Wrote a small program that gets the feature vectors, given an audio file using librosa package.
+
 Started looking into LSTM recurrent neural networks which has to be used for speech to text.
 
 Links:
@@ -117,6 +118,7 @@ Started Work on Training Algorithms. Experimenting with various methods includin
 5/6/17
 Continued work on Forward Backward Algorithm. Implemented Scaling and Improved Modularity of overall code.
 Working on Interfacing Training and Classifier Programs.
+
 Started learning about tensorflow.
 
 https://www.tensorflow.org/get_started/
@@ -128,7 +130,7 @@ Project Presentations...
 Going through some sample LSTM and CTC code(reference) on tensorflow.
 https://github.com/igormq/ctc_tensorflow_example/blob/master/ctc_tensorflow_example.py
 
-8/6/17 to 10/6/17
+8/6/17 - 10/6/17
 Worked on HMM Training.
 Obtained ELSDSR Dataset for Speaker Identification.
 Trying to use hmmlearn library. If it doesn't work, have to use HMM Forward Backward Implementation.
@@ -136,7 +138,22 @@ Obtained a little improvement on training and testing.
 Obtaining new data sets.
 Found a few bugs in the code. Found out how to tune a few parameters like Number of States, Number of Clusters etc...
 
-12/6/17
+12/6/17 - 13/6/17
 Trained HMM for 3 speakers and obtained close to 100% accuracy. Number of States = 8 and Number of Clusters = 1024.
 Trying to obtain more data so that the probability margins are not very close.
+Looking at other options like GMMs to improve performance.
 
+14/6/17
+Incorporated Gaussian Mixture Models to the existing HMM framework. Results improved drastically with 100% identification for 10 speakers. Models have been built for 10 speakers (5 Female and 5 Male).
+
+15/6/17
+Minor improvements and changes to the GMM-HMM Code. On ELSDSR Dataset, the parameters used were:
+Number of states of HMM -> 3
+Number of Gaussian Mixtures per state -> 128
+Training Data -> approx. 100 seconds per person.
+Library used -> hmmlearn
+Wrote descriptions and comments to code and uploaded to GitHub.
+
+16/6/17
+Started Literature Survey on Speech Spoofing. 
+Reading on Voice Conversion (VC) Systems and Text-to-Speech (TTS) Systems.
