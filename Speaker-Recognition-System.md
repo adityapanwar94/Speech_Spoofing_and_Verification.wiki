@@ -19,6 +19,9 @@ Vector Quantisation:
 
 The input to a HMM is of the form of observations which are a predefined set of Codewords. Whereas the output from MFCC is a set of real valued vectors. We need a mechanism to map this onto a discrete Codebook. So, we make use of some type of a Clustering Algorithm. We use K-Means clustering for this purpose as it has been proven to give good results.
 
+Gaussian Mixture Models:
+Instead of using K-Means to perform VQ, another viable to option is to use GMMs which create a mixture of Gaussian PDFs which are combined to model the input data more efficiently. Results showed GMM-HMM giving a much better accuracy than VQ-HMM based system. On the ELSDSR dataset, GMM-HMM gave 100% accuracy for 10 speakers whereas VQ-HMM gave around 85% accuracy for just 5 speakers.
+
 Hidden Markov Model:
 
 One Model is built per speaker. It is trained using Baum Welch Algorithm. It is an Expectation Maximisation (E-M)
