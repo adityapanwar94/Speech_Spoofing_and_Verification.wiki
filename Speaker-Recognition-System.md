@@ -1,14 +1,16 @@
 Speaker Recognition System
 
+STATUS : 100% Recognition for 10 speakers from ELSDSR Dataset.
+
 This systems will be used to detect a speaker from a set of already trained speakers.
 
 STEPS:
 
 1. Feature Extraction : Using MFCC (Mel Frequency Ceptral Coeffecients
-2. Vector Quantization : Using K-Means Clustering Algorithm
-3. Model Building : Hidden Markov Model
-4. Classification : Forward Algorithm
-5. Evaluation
+2. Vector Quantization : Using K-Means Clustering Algorithm.
+3. Model Building : Hidden Markov Model or Combined GMM-HMM.
+4. Classification : Forward Algorithm.
+5. Evaluation.
 
 MFCC:
 
