@@ -151,9 +151,14 @@ Minor improvements and changes to the GMM-HMM Code. On ELSDSR Dataset, the param
 Number of states of HMM -> 3
 Number of Gaussian Mixtures per state -> 128
 Training Data -> approx. 100 seconds per person.
-Library used -> hmmlearn
+Library used -> hmmlearn.
 Wrote descriptions and comments to code and uploaded to GitHub.
 
 16/6/17
 Started Literature Survey on Speech Spoofing. 
 Reading on Voice Conversion (VC) Systems and Text-to-Speech (TTS) Systems.
+
+Links:
+https://www.cs.cmu.edu/~awb/papers/icassp2009/2008_28.pdf
+https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/44312.pdf
+http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=6495700
