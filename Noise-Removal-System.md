@@ -2,6 +2,7 @@ This page contains information about the Noise Removal System made for the Speec
 Spectral Subtraction Algorithm was used to remove noise.
 
 STATUS : Works for certain SNRs.
+
 IMPROVEMENT(S) : fft calculations are not very accurate in Python. MATLAB based coding might improve system response.
 
 Concept:
