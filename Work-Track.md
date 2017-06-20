@@ -154,11 +154,19 @@ Training Data -> approx. 100 seconds per person.
 Library used -> hmmlearn.
 Wrote descriptions and comments to code and uploaded to GitHub.
 
-16/6/17
+16/6/17 - 17/6/17
 Started Literature Survey on Speech Spoofing. 
 Reading on Voice Conversion (VC) Systems and Text-to-Speech (TTS) Systems.
+Deciding on the methods: ANNs or GMMs or DNNs.
 
 Links:
 https://www.cs.cmu.edu/~awb/papers/icassp2009/2008_28.pdf
 https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/44312.pdf
 http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=6495700
+
+19/6/17
+Started the basic ground work for the Python Program.
+Debugging Multiple Layers in Speech to text Conversion
+
+20/6/17
+Learning about SPTK Toolkit, TensorFlow and LSTM-RNNs
