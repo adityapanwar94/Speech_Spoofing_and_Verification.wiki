@@ -170,3 +170,11 @@ Debugging Multiple Layers in Speech to text Conversion
 
 20/6/17
 Learning about SPTK Toolkit, TensorFlow and LSTM-RNNs
+
+21/6/17
+Started Implementing the Speech Spoofing Training Program.
+Researching on various implementation options for feature extraction, DTW and NNs
+
+22/6/17
+Feature Extraction for Spoofing.
+Found more material on Voice Conversion.
