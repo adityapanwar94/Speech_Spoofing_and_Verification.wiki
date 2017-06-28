@@ -178,3 +178,14 @@ Researching on various implementation options for feature extraction, DTW and NN
 22/6/17
 Feature Extraction for Spoofing.
 Found more material on Voice Conversion.
+
+23/6/17 - 24/6/17
+Started work on Neural Network for Mapping MCEP Features
+Working on MLSA Filter from SPTK Toolkit.
+
+26/7/17 - 27/7/17
+MLSA Filter did not work as expected. Produces noise.
+Built a primitive speech reconstructor by back tracking the procedure used to obtain features. The synthesised speech sounds robotic.
+Started implementing Keras Neural Network.
+Made Poster.
+Started work on Tutorial & Documentation.
