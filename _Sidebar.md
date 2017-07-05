@@ -6,9 +6,8 @@
 
 2. [Speech Spoofing]()
     * [Data Collection]()
-    * [Feature Extraction]()
+    * [Features]()
     * [Mapping Function]()
-    * [Reconstruction]()
 
 3. [Speech To Text]()
     * []()
