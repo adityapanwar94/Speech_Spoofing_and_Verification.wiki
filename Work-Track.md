@@ -183,9 +183,22 @@ Found more material on Voice Conversion.
 Started work on Neural Network for Mapping MCEP Features
 Working on MLSA Filter from SPTK Toolkit.
 
-26/7/17 - 27/7/17
+26/6/17 - 27/6/17
 MLSA Filter did not work as expected. Produces noise.
 Built a primitive speech reconstructor by back tracking the procedure used to obtain features. The synthesised speech sounds robotic.
 Started implementing Keras Neural Network.
 Made Poster.
 Started work on Tutorial & Documentation.
+
+28/6/17 - 29/6/17
+Made Voice Conversion Program using pyrenn.
+Debugged VC System.
+
+30/6/17
+Project Demonstration.
+
+1/7/17 - 6/7/17
+Tutorials, Documentation & Report Making.
+
+7/7/17
+End of Internship.
