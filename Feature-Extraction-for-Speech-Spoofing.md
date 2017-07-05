@@ -15,6 +15,13 @@ For the sake of reconstructed speech to be intelligible, it is not enough to jus
 
 In training phase, do the process for both source and target. We use [librosa.util.frame](https://librosa.github.io/librosa/generated/librosa.util.frame.html) to frame the signal and [pysptk.blackman](http://pysptk.readthedocs.io/en/latest/generated/pysptk.sptk.blackman.html#pysptk.sptk.blackman) to window it. We use [pysptk.mcep](http://pysptk.readthedocs.io/en/latest/generated/pysptk.sptk.mcep.html#pysptk.sptk.mcep) for feature extraction
 
+    frameLength = 1024
+    overlap = 0.25
+    hop_length = frameLength * overlap
+    order = 25
+    alpha = 0.42
+    gamma = -0.35
+
     sourceframes = librosa.util.frame(speech, frame_length=frameLength, hop_length=hop_length).astype(np.float64).T
     sourceframes *= pysptk.blackman(frameLength)
     sourcemcepvectors = np.apply_along_axis(pysptk.mcep, 1, sourceframes, order, alpha)
