@@ -34,6 +34,6 @@ Apply [numpy.argmax](https://docs.scipy.org/doc/numpy/reference/generated/numpy.
     print(closest_match_name)
 
 ## Issues
-Confusion Metric: Sometimes the log probabilities are too close that it is impossible to tell between 2 voices. So, this value was to be tuned so that confusions are reasonable.
+Confusion Metric: Sometimes the log probabilities are too close that it is impossible to tell between 2 voices. So, this value needs to be decided.
 
 
