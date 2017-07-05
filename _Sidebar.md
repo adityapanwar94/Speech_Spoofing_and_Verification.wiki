@@ -10,7 +10,7 @@
     * [Mapping](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Mapping-Function)
     * [Reconstruction](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Reconstruction)
 
-3. [Speech To Text](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Speaker-Recognition)
+3. [Speech To Text](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Speech-To-Text)
     * [Step by Step Tutorial](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Speech-Recognition-Steps)
     * [Theory, Issues & Other Approaches](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Speech-Recognition-Theory)
  
