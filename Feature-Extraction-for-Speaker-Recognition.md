@@ -11,8 +11,8 @@ For more details, go through the following [link](http://practicalcryptography.c
 
 ## Parameters
 
-1. Framing Window Size: (sample_rate * 25) rounded to the closest power of 2. We used default value.
-2. Framing Window Step: (sample_rate * 5) or (sample_rate * 10) rounded to closest  power of 2. We used default value.
+1. Framing Window Size: `sample_rate * 25` rounded to the closest power of 2. We used default value.
+2. Framing Window Step: `sample_rate * 5` or `sample_rate * 10` rounded to closest  power of 2. We used default value.
 3. Windowing: Optional. We did not use it and is not recommended.
 4. Number of MFCC Features : We took 13 MFCC features (default) and did not take delta and delta-delta features as they would introduce more dimensionality.
 
