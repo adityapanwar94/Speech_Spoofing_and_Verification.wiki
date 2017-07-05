@@ -7,8 +7,7 @@
 2. [Speech Spoofing](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Speech-Spoofing)
     * [Data Collection](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Data-Collection-for-Speech-Spoofing)
     * [Feature Extraction](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Feature-Extraction-for-Speech-Spoofing)
-    * [Mapping Function]()
-    * [Voice Conversion]()
+    * [Mapping]()
     * [Reconstruction]()
 
 3. [Speech To Text]()
