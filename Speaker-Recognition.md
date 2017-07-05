@@ -2,7 +2,7 @@
 The built system could classify 10 voices with 100% accuracy tested on the ELSDSR dataset with 90 seconds of test speech per speaker.
 
 ## Workflow
-
+![](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/blob/master/Speaker_Recognition/Workflow.png)
 
 ## Steps
 1. Data Collection
