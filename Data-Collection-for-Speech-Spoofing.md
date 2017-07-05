@@ -12,6 +12,10 @@ Once data is loaded into the program, we have to convert it to numbers. This can
     file_name = "source_train.wav"
     speech, rate = librosa.core.load(file_name)
 
+## Time Alignment of Data
+If input data is not aligned in time, we need to perform [Dynamic Time Warping](https://librosa.github.io/librosa/generated/librosa.core.dtw.html#librosa.core.dtw).
+
 ## Issues
 1. How much Training Data ?: This was something that was experimented a lot with. After multiple checks, we had only used around 50 utterances to train the initial model.
 2. Concatenating Data using librosa did not work as expected.
+3. 
