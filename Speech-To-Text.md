@@ -3,10 +3,10 @@
 The main aim of the system is to covert speech to text using a model which has been trained using several utterances along with their transcripts.
 
 ## Steps
-1. [Creating the dataset]()
-2. [Creating the model and training]()
-3. [Testing and evaluating the model]()
-4. [Saving and Loading the trained model]()
+1. Creating the dataset.
+2. Creating the model and training.
+3. Testing and evaluating the model.
+4. Saving and Loading the trained model.
 
 ## Future Extensions
 1. A language model can be made to improve the accuracy of speech to text model.
