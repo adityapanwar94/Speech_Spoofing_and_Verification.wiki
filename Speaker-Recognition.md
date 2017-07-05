@@ -20,6 +20,11 @@ The built system could classify 10 voices with 100% accuracy tested on the ELSDS
 1. Attendance in Classrooms.
 2. Voice Based Security in addition to Biometrics.
 
+## Installations
+1. NumPy: [numpy](https://www.scipy.org/scipylib/download.html)
+2. Hidden Markov Models: [hmmlearn](https://pypi.python.org/pypi/hmmlearn)
+3. Speech Signal Analysis: [librosa](https://pypi.python.org/pypi/librosa)
+
 ## References
 + [Text Independent Speaker Recognition using HMMs](http://www.wcsit.org/pub/2012/vol.2.no.6/Text-Independent%20Speaker%20Identification%20Using%20Hidden%20Markov%20Model.pdf)
 + [Speaker Recognition using GMM-HMM Hybrid Model](https://link.springer.com/content/pdf/10.1007%2FBFb0016000.pdf)
