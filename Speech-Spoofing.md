@@ -8,9 +8,8 @@ The goal of this system if to convert the voice of one person to another person 
 ## Steps
 1. [Data Collection]()
 2. [Feature Extraction]()
-3. [Finding Mapping Function]()
-4. [Voice Conversion]()
-5. [Reconstruction]()
+3. [Mapping]()
+4. [Reconstruction]()
 
 ## Future Extensions
 1. [PSOLA](https://en.wikipedia.org/wiki/PSOLA): This method can be used for reconstruction of speech signal effectively. It is supported in [Praat](http://www.fon.hum.uva.nl/praat/) Toolkit.
