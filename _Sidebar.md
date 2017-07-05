@@ -11,7 +11,7 @@
     * [Reconstruction](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Reconstruction)
 
 3. [Speech To Text]()
-    * [Data Collection]()
-    * [Creating Model]()
-    * [Evaluating Model]()
-    * [Saving & Restoring]()
+    * [Theory]()
+    * [Step by Step Tutorial]()
+    * [Issues & Other Approaches]()
+ 
