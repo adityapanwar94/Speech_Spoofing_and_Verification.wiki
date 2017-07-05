@@ -6,10 +6,10 @@ The goal of this system if to convert the voice of one person to another person 
 ![](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/blob/master/Speech_Spoofing/Workflow.png)
 
 ## Steps
-1. [Data Collection]()
-2. [Feature Extraction]()
-3. [Mapping]()
-4. [Reconstruction]()
+1. [Data Collection](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Data-Collection-for-Speech-Spoofing)
+2. [Feature Extraction](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Feature-Extraction-for-Speech-Spoofing)
+3. [Mapping](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Mapping-Function)
+4. [Reconstruction](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Reconstruction)
 
 ## Future Extensions
 1. [PSOLA](https://en.wikipedia.org/wiki/PSOLA): This method can be used for reconstruction of speech signal effectively. It is supported in [Praat](http://www.fon.hum.uva.nl/praat/) Toolkit.
@@ -29,6 +29,7 @@ The goal of this system if to convert the voice of one person to another person 
 5. [keras](https://keras.io)
 
 # References
++ [Voice Conversion Implementation](https://github.com/Pooja-Donekal/Voice-Conversion)
 + [Overview](http://www.sciencedirect.com/science/article/pii/S0167639315300698)
 + [Voice Conversion using ANN](https://www.cs.cmu.edu/~awb/papers/icassp2009/2008_28.pdf)
 + [Voice Conversion using Deep RNN](https://github.com/albertaparicio/tfg-voice-conversion)
