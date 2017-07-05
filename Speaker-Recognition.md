@@ -5,10 +5,10 @@ The built system could classify 10 voices with 100% accuracy tested on the ELSDS
 ![](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/blob/master/Speaker_Recognition/Workflow.png)
 
 ## Steps
-1. Data Collection
-2. Feature Extraction
-3. Model Building & Training
-4. Classification
+1. [Data Collection](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Data-Collection-for-Speaker-Recognition)
+2. [Feature Extraction](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Feature-Extraction-for-Speaker-Recognition)
+3. [Model Building & Training](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Training-Speaker-Recognition)
+4. [Classification](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Classifier-for-Speaker-Recognition)
 
 ## Future Extensions
 1. Confusion Estimate.
