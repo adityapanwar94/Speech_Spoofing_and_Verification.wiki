@@ -30,7 +30,7 @@ The goal of this system if to convert the voice of one person to another person 
 5. [keras](https://keras.io)
 
 # References
-+[Overview](http://www.sciencedirect.com/science/article/pii/S0167639315300698)
-+[Voice Conversion using ANN](https://www.cs.cmu.edu/~awb/papers/icassp2009/2008_28.pdf)
-+[Voice Conversion using Deep RNN](https://github.com/albertaparicio/tfg-voice-conversion)
-+[Thesis on VC using Deep RNN](http://www.inesc-id.pt/pt/indicadores/Ficheiros/11103.pdf)
++ [Overview](http://www.sciencedirect.com/science/article/pii/S0167639315300698)
++ [Voice Conversion using ANN](https://www.cs.cmu.edu/~awb/papers/icassp2009/2008_28.pdf)
++ [Voice Conversion using Deep RNN](https://github.com/albertaparicio/tfg-voice-conversion)
++ [Thesis on VC using Deep RNN](http://www.inesc-id.pt/pt/indicadores/Ficheiros/11103.pdf)
