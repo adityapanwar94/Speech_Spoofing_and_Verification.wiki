@@ -71,3 +71,15 @@ Once Model parameters are learned, we have to store them. We also need a name st
 #### Pickling
     sample = GMMModel(model, "MREM")  # TODO: Change Name as well.
     pickle.dump(sample, f)
+
+## Issues
+1. Decisions on No of States & No of Mixtures: This is more trivial than it might seem. No of states must be 3 to 10. Number of Mixtures is better off being a power of 2 and somewhere between 32 and 512. Different values were tried and models were critically evaluated to arrive at the values.
+2. Finding a library / implementation : The hmmlearn library was removed from scikit-learn API and was Deprecated. So, there are a lot of Deprecation and Divide by 0 warnings. There is a possibility of the model not working as expected because of such problems. MATLAB has a good HMM Toolkit which can be used.
+3. Using GMM instead of K-Means: K-Means quantises all the feature vectors into discrete observations. Instead GMM does a soft quantisation. So, it might be able to model things that might otherwise be lost. This [link](https://en.wikipedia.org/wiki/Expectation–maximization_algorithm#Gaussian_mixture) explains this situation better.
+
+## HMM with Discrete Emissions
+HMM with discrete emissions was initially planned for the project. That can be implemented using [MultinomialHMM](http://hmmlearn.readthedocs.io/en/latest/api.html#multinomialhmm) class of hmmlearn. In this case, it was also required that we quantise the input feature vectors into codebooks. This can be done using scikit-learn [KMeans](http://scikit-learn.org/stable/modules/generated/sklearn.cluster.KMeans.html#sklearn.cluster.KMeans.fit) class.  The steps are similar except there is a step between feature extraction and model building. We have to quantise the feature vectors into K Discrete Codebooks. This is done using K Means. 128 or 256 codes are recommended. KMeans.fit() is used to find the centroids. In the classifier program also, we have to use the predict() method to assign every feature vector a discrete code.
+
+## Video Tutorials
+1. [HMM](https://www.youtube.com/watch?v=TPRoLreU9lA)
+2. [GMM](https://www.youtube.com/watch?v=TPRoLreU9lA)
