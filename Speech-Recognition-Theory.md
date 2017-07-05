@@ -9,7 +9,7 @@ Before starting with dilated convolution neural network one must know what dense
 ## Dilated Convolution
 Convolution can be thought of as a process of feature extraction or even down sampling. Normal convolution cannot be used for dense prediction and the solution to this problem is dilated convolution. It is a rectangular prism of convolutional layers, with no pooling or subsampling. 
 
-#Issues
+# Issues
 
 1. The model is made in TensorFlow with reference to the wavenet model which was built on top of sugartensor (it is a high level library based on TensorFlow). When we trained it, the cost came down to around 34.6 which still is required to made less but the improvement is remarkable. To reduce the cost we only need to provide it with more data. Remember we are training it with 44k samples only and thats too less as compared to what wavenet model was trained on (around 2 lakh samples). So hopefully if you ever got access to a big dataset it will work. Because in VCTK dataset theres only 44k samples out of which only like 400 samples are "unique"(different sentences) and remaining its all repeated in different voice by different people.
 2. Input Dimensions: Some functions need input arrays that are 2 Dimensions while others need data that is 3 Dimensions or a List of 2D Arrays. So, we have to take utmost care when converting and take full advantage of numpy documentation[]. It saves the trouble of loss of data in conversion. So, a modular approach is needed where each segment is tested separately and all variables’ shapes are verified every step using shape() method [].
