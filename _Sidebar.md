@@ -6,11 +6,13 @@
 
 2. [Speech Spoofing]()
     * [Data Collection]()
-    * [Features]()
+    * [Feature Extraction]()
     * [Mapping Function]()
+    * [Voice Conversion]()
+    * [Reconstruction]()
 
 3. [Speech To Text]()
-    * []()
-    * []()
-    * []()
-    * []()
+    * [Data Collection]()
+    * [Creating Model]()
+    * [Evaluating Model]()
+    * [Saving & Restoring]()
