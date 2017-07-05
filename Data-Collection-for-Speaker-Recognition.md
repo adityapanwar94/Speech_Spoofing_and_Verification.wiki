@@ -24,6 +24,9 @@ Once data is loaded into the program, we have to convert it to numbers. This can
 
     speech, rate = librosa.core.load(file_names[0])
 
+## Issues
+1. How much Training Data ?: This was something that was experimented a lot with. Finally 90 seconds was taken. But maybe even lesser data could have worked. It is a trade off between number of speakers and training data for each speaker. For our training set of 10 speakers and out goal of 100% accuracy, 90 to 100 seconds of training data was ideal.
+
 
 
 
