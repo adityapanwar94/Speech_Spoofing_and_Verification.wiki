@@ -1,5 +1,7 @@
 # Step By Step Tutorial
 
+It is highly recommended that one must keep referring the [code](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/tree/master/Speech_to_text) while going through the steps to understand the steps properly and efficiently.
+
 ## Creating Dataset
 
 So we cant just feed a speech file (.wav file) to our neural network and expect an output as text. Basically, the idea is to convert the wav files into numbers and also the we have to map texts into numbers. A separate stand-alone script has been written in order to create the dataset but the script can be integrated with the model script. Creating the data set means generating tensors to feed inputs and also creating label tensor for training. First we will see how the input tensor is created. 
