@@ -1,10 +1,10 @@
 # Theory
 
-## CTC	
-Connectionist Temporal Classification is an objective function that allows an RNN to be trained for sequence transcription tasks without requiring any prior alignment between the input and target sequences.
-
 ## Dense Prediction
-Before starting with dilated convolution neural network one must know what dense prediction is. Consider an example of an image, we give label to each and every pixel of the image and this is called dense prediction. In speech these pixel are MFCC features, so every feature is labeled to some or the other alphabet(or space or a blank) and this is called dense prediction.
+Before starting with speech-to-text one must know what is dense prediction because we always make dense predictions in speech-to-text. Consider an example of an image, we give label to each and every pixel of the image and this is called dense prediction. In speech these pixel are MFCC features, so every feature is labeled to some or the other alphabet(or space or a blank) and this is called dense prediction.
+
+## CTC	
+Connectionist Temporal Classification is an objective function. It is a probabilistic model. It allows an RNN to be trained for sequence transcription tasks without requiring any prior alignment between the input and target sequences. CTC is a very important block which is used in the training process. CTC tries to map every feature to a label. So we have 28 labels, 26 are for alphabets one is space and another is blank label. blank label means it cant say anything about it. So CTC gives probabilities out of those 28 labels and trains according to the CTC loss. It keeps giving probabilities for every features in the speech and thus we need something called as CTC decoder which combines all these probabilities and gives us a proper output without repetition. Very good explanation of CTC is given is [this link](http://www.cs.toronto.edu/~graves/icml_2006.pdf).
 
 ## Dilated Convolution
 Convolution can be thought of as a process of feature extraction or even down sampling. Normal convolution cannot be used for dense prediction and the solution to this problem is dilated convolution. It is a rectangular prism of convolutional layers, with no pooling or subsampling. 
