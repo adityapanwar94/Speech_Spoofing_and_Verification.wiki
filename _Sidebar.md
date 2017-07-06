@@ -13,5 +13,5 @@
 3. [Speech To Text](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Speech-To-Text)
     * [Theory](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Speech-Recognition-Theory)
     * [Step by Step Tutorial](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Speech-Recognition-Steps)
-    * [Other Approache and Issues](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Speech-Recognition-Theory)
+    * [Other Approache and Issues](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Other-Approach-and-Issues-for-s2t)
  
