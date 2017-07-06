@@ -1,21 +1,23 @@
 **Tutorial Navigation**
 
-1. [**Speaker Recognition**](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Speaker-Recognition)
+* [**Home**](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki)
+
+* [**Speaker Recognition**](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Speaker-Recognition)
     * [Data Collection](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Data-Collection-for-Speaker-Recognition)
     * [Feature Extraction](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Feature-Extraction-for-Speaker-Recognition)
     * [Training & Storing](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Training-Speaker-Recognition)
     * [Classification](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Classifier-for-Speaker-Recognition)
 
-2. [**Speech Spoofing**](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Speech-Spoofing)
+* [**Speech Spoofing**](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Speech-Spoofing)
     * [Data Collection](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Data-Collection-for-Speech-Spoofing)
     * [Feature Extraction](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Feature-Extraction-for-Speech-Spoofing)
     * [Mapping](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Mapping-Function)
     * [Reconstruction](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Reconstruction)
 
-3. [**Speech To Text**](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Speech-To-Text)
+* [**Speech To Text**](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Speech-To-Text)
     * [Theory](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Speech-Recognition-Theory)
     * [Step by Step Tutorial](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Speech-Recognition-Steps)
     * [Other Approaches and Issues](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Other-Approach-and-Issues-for-s2t)
 
-* [Worktrack](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Work-Track)
+* [**Worktrack**](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Work-Track)
  
