@@ -1,5 +1,7 @@
 # Speech To Text
 
+[Click here](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/wiki/Speech-Recognition-Steps) to go directly to see the steps involved making the speech-to-text system.
+
 The main aim of the system is to covert speech to text using a model which has been trained using several utterances along with their transcripts.
 
 ## Steps
