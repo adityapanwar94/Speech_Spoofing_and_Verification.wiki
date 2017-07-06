@@ -1,6 +1,6 @@
 # Step By Step Tutorial
 
-It is highly recommended that one must keep referring the [code](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/tree/master/Speech_to_text) while going through the steps to understand the steps properly and efficiently.
+It is highly recommended that one must keep referring the [code](https://github.com/eYSIP-2017/eYSIP-2017_Speech_Spoofing_and_Verification/tree/master/Speech_to_text) while going through the steps to understand the steps properly and efficiently. Also make sure you have gone through the theory.
 
 ## Creating Dataset
 
