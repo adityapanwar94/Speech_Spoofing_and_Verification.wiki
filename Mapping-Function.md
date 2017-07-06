@@ -34,7 +34,7 @@ Now, in the mapping process, we first obtain features of the input file using th
 ## Other Approaches
 
 ### Keras Model
-An RNN model with keras can be built. It is a Sequential model with 2 Hidden Layers and One Time Distributed Dense Output Layer. This framework was suggested in the [following paper](http://www.inesc-id.pt/pt/indicadores/Ficheiros/11103.pdf).
+An RNN model with keras can be built. It is a Sequential model with 2 Hidden Layers and One Time Distributed Dense Output Layer. This framework was suggested in the following [paper](http://www.inesc-id.pt/pt/indicadores/Ficheiros/11103.pdf).
 
 ### Sequence to Sequence Models
 If one wishes not to perform DTW to non time aligned data, sequence to sequence models with attention mechanism is a good alternative. Please continue [here](http://www.inesc-id.pt/pt/indicadores/Ficheiros/11103.pdf)
