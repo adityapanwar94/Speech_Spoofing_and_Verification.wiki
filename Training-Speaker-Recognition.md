@@ -13,7 +13,7 @@ We use HMM with Gaussian Mixture Emissions to model Speaker related information.
 ### Implementation
 
 #### Initial Parameters
-    n = 3  # Number of States of HMM.
+    N = 3  # Number of States of HMM.
     Mixtures = 128  # Number of Gaussian Mixtures.
 
 #### Using Randomly Initialised Parameters:
