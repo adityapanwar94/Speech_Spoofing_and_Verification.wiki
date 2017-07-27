@@ -76,7 +76,7 @@
 + Started learning about tensorflow.
 
 6/6/17
-+ Project Presentations...
++ Progress Presentation.
 
 7/6/17
 + Going through some sample LSTM and CTC code(reference) on TensorFlow.
