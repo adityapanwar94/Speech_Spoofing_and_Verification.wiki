@@ -27,5 +27,5 @@ The project contains 3 separate modules that were built using Machine Learning T
 + [Voice Conversion using ANN](https://www.cs.cmu.edu/~awb/papers/icassp2009/2008_28.pdf)
 + [Voice Conversion using Deep RNN](https://github.com/albertaparicio/tfg-voice-conversion)
 + [Wavenet Speech To Text Model](https://github.com/buriburisuri/speech-to-text-wavenet)
-+ [LSTM based speech to text model](https://igormq.github.io/2016/07/19/ctc-tensorflow-timit/)
++ [LSTM Based Speech To Text Model](https://igormq.github.io/2016/07/19/ctc-tensorflow-timit/)
 + [Speech To Text Using Deep Learning](https://medium.com/@ageitgey/machine-learning-is-fun-part-6-how-to-do-speech-recognition-with-deep-learning-28293c162f7a)
