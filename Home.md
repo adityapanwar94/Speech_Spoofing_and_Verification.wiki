@@ -24,3 +24,8 @@ The project contains 3 separate modules that were built using Machine Learning T
 + [MFCC Features](http://practicalcryptography.com/miscellaneous/machine-learning/guide-mel-frequency-cepstral-coefficients-mfccs/).
 + [Speaker Recognition using GMM-HMM Hybrid Model](https://link.springer.com/content/pdf/10.1007%2FBFb0016000.pdf)
 + [Hidden Markov Models in Speech Applications by Rabiner](https://www.cs.ubc.ca/~murphyk/Bayes/rabiner.pdf)
++ [Voice Conversion using ANN](https://www.cs.cmu.edu/~awb/papers/icassp2009/2008_28.pdf)
++ [Voice Conversion using Deep RNN](https://github.com/albertaparicio/tfg-voice-conversion)
++ [Wavenet Speech To Text Model](https://github.com/buriburisuri/speech-to-text-wavenet)
++ [LSTM based speech to text model](https://igormq.github.io/2016/07/19/ctc-tensorflow-timit/)
++ [Speech To Text Using Deep Learning](https://medium.com/@ageitgey/machine-learning-is-fun-part-6-how-to-do-speech-recognition-with-deep-learning-28293c162f7a)
